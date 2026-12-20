@@ -1,69 +1,65 @@
-# Sara Whittier | Environmental science portfolio
+# Sara Whittier | Portfolio
 
-## Start here
+Extract the entire ZIP and open index.html in your browser. Keep the assets folder beside the HTML pages. There is no build step.
 
-1. Extract the ZIP first. On Windows, right-click the ZIP and choose **Extract All**.
-2. Double-click **index.html** to preview the website in your browser. All files work offline. No installation, account, or build step is needed.
-3. In VS Code, choose **File → Open Folder** and select the extracted folder containing the HTML files.
-4. Try your first edit. Open **index.html**, find “I study how landscapes change”, change a few words, and save with Ctrl+S. Refresh the browser with Ctrl+R.
+## Add your introduction
 
-## Before publishing
+Open about.html and search for `id="introduction"`. Replace `<!-- Write your introduction here -->` with your paragraph, leaving the opening and closing p tags in place. The empty paragraph stays invisible until you add words.
 
-- Read the first-person writing aloud and adjust it to your voice. The project stories are draft copy. Confirm dates, roles, research details, and any permissions needed for research materials. The Georgia DNR role and hellbender page come from earlier background and were absent from the résumé used here. Confirm that entry or remove its cards, detail page, and timeline entry.
-- The résumé PDF is a condensed draft without a phone number or email. Check your degree status and replace the PDF with your preferred public copy before sharing. To preserve all download links, save it as **assets/Sara-Whittier-Resume.pdf**.
-- Add a professional contact method if you want one. Look for the contact comment near the bottom of **about.html** and replace it with your own version of the following link. Replace the example email in both places.
+## Editing the navigation and layout
 
-```html
-<p><a href="mailto:you@example.com">you@example.com</a></p>
-```
+- Each page contains the same navigation. Put aria-current="page" on the active tab only. Research pages use aria-current="location" for their parent tab.
+- At wider sizes, the links fit on a single line. On smaller laptops the brand has its own row. On tablets and phones, open Menu.
+- Keep each heading and all its paragraphs inside the same story-text div. For a two-column row, use two such divs. The columns will stack on small screens.
+- To attach another project to a course, copy a link with class="text-link course-project" and paste it inside the relevant details block after the course description.
+- The Okefenokee page includes the R excerpt. Its download is assets/work/fire-frequency.R and expects the analysis table GAMM_AR_data with site_id and fire_id.
 
-- Remove any information you want to keep private. Avoid sensitive species locations, private contact details, and GPS metadata in photos. Keep unpublished work off the site unless you have approval to share it.
-- The WebP images are AI-generated placeholders. The person on the ridge is fictional. The ocean drawing is a schematic. None of these files are field evidence or research results.
+## Course and work photos
 
-## Where to edit
+- Open coursework.html and search for the course name. The photos are inside the matching details element. Each photo has a link (href) and an image (src). Change both to your new file and update the alt description and caption. Keep the file extension and capitalization the same as the file you add.
+- Use coursework.html#scuba to link directly to the open diving gallery. The first two links in dive-grid are the large previews. When adding photos, update the count in the heading too.
+- Related examples in GIS, Earth Materials, Analytical Chemistry, Ecology and Wetland Plant Taxonomy come from project and nature photos. Replace these with class-specific photos whenever you like.
+- In experience.html, look for role-photos to change a job’s images. Flyer examples are in flyer-grid. Each links to a PDF and shows a small JPG preview. New files are in assets/portfolio.
+- In soil.html and coral.html, keep the Methods paragraphs together in story-text. Add each related photo to the neighboring lab-grid. This keeps a tall image from opening a gap between paragraphs.
 
-| File | Content |
+## A first edit
+
+1. Open soil.html in a text editor and find `class="skill-focus"`.
+2. Edit only the words between the following `<p>` and `</p>` tags.
+3. Save and refresh your browser. The green panel should show the new text.
+4. To change the short excerpt too, search projects.html for `href="soil.html"` and update the words after `</b>` in that card.
+
+## Files to edit
+
+| Page | Files |
 | --- | --- |
-| index.html | Homepage, introduction, buttons, and featured projects |
-| about.html | Personal story, education, skills, and space for contact links |
-| projects.html | All project cards and filters |
-| okefenokee.html, coral.html, hellbenders.html, ocean.html | Individual case studies |
-| project-template.html | Unlinked starting point for a new case study |
-| experience.html | Timeline of selected roles |
-| gallery.html | Image grid and captions |
-| style.css | Color variables at the top, then typography, layouts, and phone styles |
-| script.js | Mobile menu, filters, homepage slides, and enlarged gallery images |
-| assets/ | Images, fonts, licenses, and downloadable résumé |
+| Home and featured cards | index.html |
+| Project groups and short skill excerpts | projects.html |
+| Geology | cabretta.html, coral.html, soil.html |
+| Ecology | okefenokee.html, shrimp.html, wetlands.html |
+| Communication | satilla.html, talks.html |
+| Work History and Field Work | experience.html, fieldwork.html |
+| Gallery, About Me and Course Work | gallery.html, about.html, coursework.html |
 
-The header and footer are repeated in each HTML file so every page loads independently. Use **Ctrl+Shift+F** in VS Code to find repeated wording across the folder. Keep the active navigation marker on the correct link.
+Look for `.skill-focus` in style.css to change skill colors and spacing across all projects. The smaller author note uses `.author-note`. Each project card links to a separate HTML page. To move a card, cut the entire card from its opening link through its closing `</a>`, paste it inside another group's grid, and match its data-tags value and category to the new group. Also update the small discipline heading on the project page.
 
-## Replace a photograph
+## Working with project pages
 
-Replace the file in **assets** with a new image using the same name and format. Use a wide landscape composition for **ridge.webp** with the subject toward the right. The three smaller photographs are **swamp.webp**, **coral.webp**, and **stream.webp**. A 3 to 2 horizontal crop works well.
+Each project starts with skills and a short section headed “Why it matters”. The text in a story-row stays beside its associated figures on desktop and above them on small screens. A link labeled photo opens a viewer. Select the enlarged image to open the original file. In the Okefenokee figures, src points to a smaller preview and href opens the full-resolution PNG.
 
-A JPG also works. Copy it to **assets**, then use a folder-wide search to change every matching filename, including the references in **script.js**. Renaming a JPG extension to WebP does not convert it.
+- Edit both stages of the wetland project in wetlands.html. The previous water-quality.html address forwards to the first half of the semester. Each stage has five graphs. The two poster links appear together at the bottom.
+- For the Trial by Fire and Water slideshow, open talks.html and search for data-deck. Duplicate one figure with the class slide to add a photo. Update the image, link, alt text and caption. The slide count updates automatically.
+- To change the seminar flyer, replace the PDF and its preview in assets/work. The original research posters also live there. Their links sit in the sources section of each project.
+- Graphs and photos are separate files. Keep extensions and capitalization exactly as written.
 
-Update each image description in the HTML alt attributes, gallery captions, project captions, and the scenes list in **script.js**. Cards have intentionally empty alt text because their adjacent titles identify the links. Replace the gallery introduction, footer notice, and other illustration labels when you replace the corresponding images. Search for “AI”, “illustration”, and “placeholder” to find them.
+## Adding images and products
 
-## Add a project
+- For a row of images, open soil.html or satilla.html. Inside an inset or tiles section, copy a whole link starting with `<a class="photo"` through its closing `</a>`. Put your file in assets/work, change both href and src to match it, and type your caption. The arrows in the viewer cycle through the images in that row.
+- To add a brochure, copy one whole link under Brochures in satilla.html. Point href to the PDF and src to a preview image. Change the visible caption. Each brochure already includes both sides in the PDF.
+- To add an optional sample carousel to any project, put the images in assets and open media.js. Find the matching project and remove the two slashes before each line you want. Update the file names and captions. Copy more lines as needed. Empty lists stay out of sight.
+- The fire page has a separate list near the end of fieldwork.html. Find fieldPhotos and follow the same steps for trail, prescribed fire and western assignments.
+- File names and capital letters must match. Use forward slashes in paths.
 
-1. Copy **project-template.html** and name it something short, such as **groundwater.html**. Keep the copy alongside **index.html**.
-2. Update the browser title, description, discipline, project question, sections, image, and caption. Search for square brackets to find the writing prompts.
-3. In **projects.html**, copy a full card from the opening `<a class="card"` through its closing `</a>`. Paste it into the same grid. Change its link, image, category, title, summary, and tags.
-4. Choose one or more space-separated tags from `geology`, `ecology`, `spatial`, and `field`. The filters use these tags. A project with `data-tags="geology spatial"` appears under both Geology and Spatial analysis.
-5. To feature the project, copy its card into **index.html** in place of an existing one. Three featured cards make one desktop row.
-6. Test the card, filters, and page at a narrow browser width. To share a filtered view, use a link like `projects.html#spatial`.
+## GitHub Pages
 
-## Publish on GitHub Pages when ready
-
-1. Create a GitHub repository or use a repository you control. Back up existing work before replacing files. If you want a personal homepage at `https://USERNAME.github.io/`, use the repository name `USERNAME.github.io` with your real username. A repository named `portfolio` normally produces `https://USERNAME.github.io/portfolio/`.
-2. Upload the extracted website files and the entire **assets** directory to the top level of the repository. The first thing you should see there is **index.html**, alongside the other files. Keep **README.md** and **project-template.html** locally if you prefer. The included empty **.nojekyll** file skips Jekyll processing.
-3. Commit the changes to your publishing branch, usually **main**. In the repository, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select the branch and **/(root)**, then save.
-4. Check the published link on the Pages settings screen after deployment completes. Try all filters, project links, the résumé download, mobile navigation, and gallery. If something is missing, check the capitalization of file names and the directory structure.
-5. To update the site later, commit edits to the same branch.
-
-Treat published content as public even if the repository itself is private. GitHub Free supports Pages for public repositories. See [GitHub’s publishing guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
-
-## Included assets
-
-DM Sans and Lora are included locally under the SIL Open Font License. Keep each font’s OFL.txt file with its folder when redistributing. The mountain mark, contour decoration, and ocean illustration are SVG files that can be edited in a text editor. The decorative contours do not represent a surveyed location.
+Back up your current site, especially any photos and résumé updates. Compare your files with this version before merging. Put the extracted site files in the publishing folder, keeping index.html at its top level. Uploading the ZIP alone will not display the site. If you merge into an existing project, older files such as ocean.html can remain accessible by direct URL until you remove them. Preview the pages, résumé and linked documents before publishing.

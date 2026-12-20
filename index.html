@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Environmental scientist | Sara Whittier</title>
-  <meta name="description" content="Sara Whittier’s environmental science portfolio covers geology, ecology, spatial analysis, and field research.">
+  <meta name="description" content="Sara Whittier’s work in geology, ecology, spatial analysis, fieldwork, and science communication.">
   <link rel="icon" href="assets/mark.svg">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
@@ -17,69 +17,63 @@
       <button class="menu" aria-controls="navigation" aria-expanded="false">Menu <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button>
       <nav id="navigation" aria-label="Main">
         <a href="index.html" aria-current="page">Home</a>
-        <a href="projects.html">Projects</a>
-        <a href="experience.html">Experience</a>
-        <a href="gallery.html">Gallery</a>
-        <a href="about.html">About</a>
-        <a class="button" href="assets/Sara-Whittier-Resume.pdf" download>Resume<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+        <a href="projects.html">Research and Service Learning Projects</a>
+        <a href="fieldwork.html">Field Work</a>
+        <a href="experience.html">Work History</a>
+        <a href="coursework.html">Course Work</a>
+        <a href="about.html">About Me</a>
+        <a class="button" href="assets/Sara-Whittier-Resume.pdf" download>Resume <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
       </nav>
     </div>
   </header>
   <main id="main">
     <!-- Update the introduction here. Edit the additional slides in script.js. -->
     <section class="hero">
-      <img id="landscape" src="assets/idaho.webp" alt="Overlook at Smoking Point Idaho">
+      <img id="landscape" class="closeup" src="assets/sara/backpacking.webp" alt="Sara Whittier backpacking beside a pond">
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow">Environmental scientist</p>
+          <div class="identity"><img src="assets/sara/portrait.webp" alt="Sara Whittier"><p class="eyebrow">Environmental scientist</p></div>
           <h1>Sara Whittier</h1>
-          <p class="intro">I study how landscapes change, combining geology, ecology, and spatial analysis with hands-on field research.</p>
+          <p class="intro">From individual coral skeletons to entire wetlands, I use observations at different scales to ask how natural systems change.</p>
           <div class="actions">
             <a href="projects.html" class="button solid">Explore projects <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
-            <a href="about.html" class="button">About me</a>
+            <a href="about.html" class="button">About Me</a>
           </div>
         </div>
-        <div class="pager" role="group" aria-label="Landscape illustrations">
-          <div class="counter" aria-hidden="true"><span id="slide-number">01</span><span>03</span></div>
+        <div class="pager" role="group" aria-label="Field gallery">
+          <div class="counter" aria-hidden="true"><span id="slide-number">01</span><span>04</span></div>
           <span class="sr" id="scene-name" aria-live="polite"></span>
           <button class="round" data-slide="-1" aria-label="Previous landscape"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
           <button class="round" data-slide="1" aria-label="Next landscape"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
         </div>
       </div>
     </section>
-    <!-- Featured cards are copied from projects.html. Keep the two versions in sync. -->
+    <!-- The first two cards link to research projects. The third opens Field Work. -->
     <section class="wrap featured">
       <div class="row">
-        <h2>Featured projects</h2>
+        <h2>Featured work</h2>
         <a class="text-link" href="projects.html">All projects <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
       </div>
       <div class="grid">
-        <a class="card" href="okefenokee.html" data-tags="ecology spatial">
-          <span class="frame"><img src="assets/map.webp" alt=""></span>
-          <span class="category">Ecology · Remote sensing</span>
-          <h3>Fire recovery in the Okefenokee <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></h3>
-          <p>Tracking vegetation change in a fire-prone wetland with two decades of satellite observations.</p>
+        <a class="card coral" href="coral.html">
+          <span class="frame"><img loading="lazy" src="assets/work/coral-coralsample4-card.webp" alt=""></span>
+          <span class="category">Geology</span>
+          <h3>Mineralogy of Coral Skeletons <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></h3>
+          <p><b>Skills Gained</b> Raman spectroscopy operation (independent) · X-ray diffraction (with aid)</p>
         </a>
-        <a class="card" href="coral.html" data-tags="geology">
-          <span class="frame"><img src="assets/sample.webp" alt=""></span>
-          <span class="category">Geology · Mineralogy</span>
-          <h3>The mineralogy of coral skeletons <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></h3>
-          <p>Comparing amino acid composition with the structure of coral aragonite at the Smithsonian.</p>
+        <a class="card okefenokee" href="okefenokee.html">
+          <span class="frame"><img loading="lazy" src="assets/work/ok-map-card.webp" alt=""></span>
+          <span class="category">Ecology</span>
+          <h3>Fire Recovery in the Okefenokee <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></h3>
+          <p><b>Skills Gained</b> R Workflows · Google Earth Engine</p>
         </a>
-        <a class="card" href="fieldwork.html" data-tags="field ecology">
-          <span class="frame"><img src="assets/fire.webp" alt=""></span>
-          <span class="category">Fieldwork</span>
-          <h3> Wildland Firefighting <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></h3>
-          <p>Field experience woriking in high stakes environments.</p>
+        <a class="card fieldwork" href="fieldwork.html">
+          <span class="frame"><img loading="lazy" src="assets/portfolio/fire.webp" alt=""></span>
+          <span class="category">Field Work</span>
+          <h3>Wildland Firefighting <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></h3>
+          <p><b>Skills Gained</b> Trail building · Pump operations · Map and compass skills</p>
         </a>
       </div>
-    </section>
-    <section class="wrap banner">
-      <div>
-        <h2>Field and lab experience</h2>
-        <p>My work has taken me from trail crews in New Mexico and wildland fire crews in Idaho to a mineral sciences lab in Washington, D.C.</p>
-      </div>
-      <a class="button" href="experience.html">View experience <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
     </section>
   </main>
   <footer>
@@ -87,10 +81,10 @@
       <div>
         <strong>Sara Whittier</strong>
         <p>Environmental science · Brunswick, Georgia</p>
-        <small></small>
       </div>
       <div class="foot-links">
-        <a class="text-link" href="about.html">About me</a>
+        <a class="text-link" href="coursework.html">Course Work</a>
+        <a class="text-link" href="about.html">About Me</a>
         <a class="text-link" href="#top">Back to top <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
       </div>
     </div>

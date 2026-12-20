@@ -4,10 +4,90 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Wildland Firefighting | Sara Whittier</title>
-  <meta name="description" content="Field experience with the Georgia Department of Natural Resources and an aquatic salamander.">
+  <meta name="description" content="Field experience working in high stakes environments from the Southeast to the Pacific Northwest.">
   <link rel="icon" href="assets/mark.svg">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
+  <!-- Only this page uses these styles. Keep the existing portfolio stylesheet. -->
+  <style>
+    .fire-story {padding-top:42px}
+    .fire-story > .eyebrow {margin-top:32px}
+    .fire-story h1 {font-size:clamp(39px,5vw,78px)}
+    .fire-story .lead {max-width:64ch;margin-bottom:44px;text-wrap:pretty}
+    .fire-section {
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      align-items:start;
+      gap:6%;
+      border-top:1px solid var(--line);
+      padding:52px 0;
+    }
+    .fire-copy .category {margin:0 0 12px;font-size:12px}
+    .fire-copy h2 {font-size:clamp(30px,2.8vw,44px);margin-bottom:20px;text-wrap:balance}
+    .fire-copy h3 {font-size:clamp(23px,2vw,29px);margin:28px 0 12px}
+    .fire-copy p+p {margin-top:16px}
+    .fire-copy details {margin:20px 0;border-block:1px solid var(--line)}
+    .fire-copy summary {color:var(--green);font-weight:700;cursor:pointer;padding:13px 0}
+    .fire-copy ul {padding-left:21px;font-size:16px;margin:0 0 16px}
+    .fire-copy li+li {margin-top:5px}
+    .fire-west .fire-media {grid-area:1/1}
+    .fire-media {margin:0;min-width:0}
+    @media (min-width:861px) and (min-height:620px) {
+      .fire-media {position:sticky;top:32px}
+    }
+    .fire-window {
+      position:relative;
+      aspect-ratio:3/2;
+      max-height:68vh;
+      border-radius:9px;
+      background:#e8e7df;
+      overflow:hidden;
+      touch-action:pan-y pinch-zoom;
+    }
+    .fire-window img,.fire-window svg {width:100%;height:100%;display:block}
+    .fire-window img {object-fit:contain}
+    .fire-window [hidden] {display:none}
+    .fire-window a {display:block;width:100%;height:100%}
+    .fire-window a:focus-visible {outline-offset:-5px}
+    .fire-window span {
+      position:absolute;
+      bottom:14px;
+      left:18px;
+      color:white;
+      font-size:13px;
+      font-weight:700;
+      letter-spacing:.05em;
+    }
+    .fire-media figcaption {margin:14px 0 0;line-height:1.5;color:var(--muted);font-size:15px}
+    .fire-controls {display:flex;align-items:center;gap:12px;margin-top:16px}
+    .fire-controls button {
+      flex:none;
+      width:44px;
+      height:44px;
+      border:1px solid var(--green);
+      border-radius:50%;
+      display:grid;
+      place-items:center;
+      color:var(--green);
+    }
+    .fire-controls button:hover {background:var(--green);color:var(--paper)}
+    .fire-controls svg {width:20px;height:20px}
+    .fire-meter {height:3px;flex:1;background:var(--line)}
+    .fire-meter span {display:block;height:100%;background:var(--rust)}
+    .fire-number {font-variant-numeric:tabular-nums;font-size:15px;letter-spacing:.04em}
+    .fire-end {border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:25px}
+    @media (max-width:860px) {
+      .fire-section {grid-template-columns:1fr;gap:25px;padding:35px 0}
+      .fire-west .fire-media {grid-area:auto}
+      .fire-story {padding-top:22px}
+      .fire-story .lead {margin-bottom:30px}
+      .fire-story > .eyebrow {margin-top:21px}
+      .fire-media {max-width:640px;width:100%;justify-self:center}
+    }
+    .fire-section:has(.fire-media:empty) {display:block}
+    .fire-media:empty {display:none}
+    .fire-copy {max-width:72ch}
+  </style>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -17,49 +97,199 @@
       <button class="menu" aria-controls="navigation" aria-expanded="false">Menu <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button>
       <nav id="navigation" aria-label="Main">
         <a href="index.html">Home</a>
-        <a href="projects.html" aria-current="location">Projects</a>
-        <a href="experience.html">Experience</a>
-        <a href="gallery.html">Gallery</a>
-        <a href="about.html">About</a>
-        <a class="button" href="assets/Sara-Whittier-Resume.pdf" download>Résumé <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+        <a href="projects.html">Research and Service Learning Projects</a>
+        <a href="fieldwork.html" aria-current="page">Field Work</a>
+        <a href="experience.html">Work History</a>
+        <a href="coursework.html">Course Work</a>
+        <a href="about.html">About Me</a>
+        <a class="button" href="assets/Sara-Whittier-Resume.pdf" download>Resume <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
       </nav>
     </div>
   </header>
   <main id="main">
-    <article class="wrap page detail">
-      <a class="text-link" href="projects.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg> All projects</a>
-      <p class="eyebrow">Fieldwork</p>
+    <article class="wrap page fire-story">
+      <a class="text-link" href="experience.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Work History</a>
+      <p class="eyebrow">Field Work</p>
       <h1>Wildland Firefighting</h1>
-      <p class="lead">xxx</p>
-      <div class="split">
-        <div class="prose">
-          <h2>Fieldwork</h2>
-          <p>xxxxxx</p>
-          <h2>A question</h2>
-          <p></p>
-          <h2>Where I would take it next</h2>
-          <p>xxx</p>
-          <!-- Optional links to a public poster, report, or repository go here. -->
+
+      <section class="fire-section" aria-labelledby="trails">
+        <div class="fire-copy">
+          <h2 id="trails">Trail and workcrew</h2>
+          <p>It started in New Mexico working in trail build and work crew. I got a taste of working outdoors and I loved it which lead me to pursue wildland firefighting.</p>
+          <!-- photo -->
         </div>
-        <figure>
-          <div class="frame"><img src="assets/fire.webp" alt="Prescription burn on the Clearwater National Forest"></div>
-          <figcaption>Prescription burn on the Clearwater National Forest</figcaption>
-        </figure>
+        <figure class="fire-media" id="trail-photo" aria-label="Trail building and work crew"></figure>
+      </section>
+
+      <section class="fire-section" aria-labelledby="georgia">
+        <div class="fire-copy">
+          <h2 id="georgia">Fire management tech</h2>
+          <p>I started this internship on a whim. I heard about the conservation corps having opportunities for young people trying to get into conservation and offering scholarships. learned about weather patterns, fire behavior, fires&#x27; effects on biodiversity, and had some interactions with the public. My internship this spring helped expand my knowledge of environmental science and helped me gain a higher understanding of the ecosystems in the southeast.</p>
+          <!-- (4 photos to the side) -->
+          <p>The season started off with a month of training. I completed several classes including s130, s190, L180, IS700, IS100, S212, and wilderness first aid. These classes cover many things that are necessary to know in the field. Wildland firefighter training covered pump operations, map and compass skills, fire investigation, and cultural resources. I found S190, introduction into wildland fire behavior, especially interesting. Fire can be predictable in its actions, but weather cannot be. I learned to always be on my feet and ready because unexpected changes in weather can lead to devastating effects if you are not ready for it. L180, Human factors in wildland fire services, adds more complexity to wildfires and prescription burns. IS700 and IS100 are introductions to the incident command system and organizations like FEMA. There are a lot of moving parts in large scale events that need to be addressed swiftly. Finally, S212 is a wildland fire chainsaws class. There was a lot to absorb in the first month, but my previous conservation experience and environmental science education helped me accurately grasp these concepts.</p>
+          <p>After the first month of training, my crew and I started out in the field. Over the next three months, we burned over 11,000 acres, and prepped over a dozen units, and worked with several organizations. Before we could burn the units, we had to prep them. This means cutting dead trees near the fire line, creating fire line by hand, scraping around manufactured structures like powerlines. Once a unit was prepared, we could burn it but only in the right weather conditions. The right weather conditions require the relative humidity, temperature, and wind direction all to be aligned. During burns there are a lot of moving parts especially in large scale burns and every organization does it a bit differently. Communication is so important, but things can get lost in translation, which on the fireline can be a big issue. Spot fires and interior lighting are two dangerous situations that with improper communications can lead to tragedy. During my time at this internship, we have had issues with a few burns. Spot fires are fires that get out of the area originally prescribed and tricky ones can be as small as your fist and become an acre within a minute. After the first month of training, I helped prep and burn thousands of acres. I worked with several organizations such as The Nature Conservancy, The Forest Service, and the Department of Natural Resources and learned firsthand the impact weather has on a burn.</p>
+        </div>
+        <figure class="fire-media" id="georgia-photos" aria-label="Prescribed fire in Georgia"></figure>
+      </section>
+
+      <section class="fire-section fire-west" aria-labelledby="west">
+        <div class="fire-copy">
+          <h2 id="west">Out West:</h2>
+          <!-- (5 photos) -->
+          <p>Shortly After fire management internship, I started working with the USFS. It was an experience I would never take back; although it was the hardest challenge I have faced. It taught me what hard work and dedication really means. I have been on assignments in Montana, Colorado, and Idaho. Geography and local climate changed in each state and therefore so did fire behavior. Throughout the 6 months of my first season, I furthered and became more experienced in the skills I had learned at my previous internship.</p>
+          <p>In the pictures to the left, although these are happy pictures in moments where we could take pictures. It does not represent most of the job. It is a serious job where homes and lives can be at stake.</p>
+        </div>
+        <figure class="fire-media" id="west-photos" aria-label="Wildland firefighting out West"></figure>
+      </section>
+      <noscript>Enable JavaScript to browse the field photographs.</noscript>
+      <div class="fire-end">
+        <a class="text-link" href="experience.html">Work History <span aria-hidden="true">→</span></a>
+        <a class="text-link" href="okefenokee.html">Fire Recovery in the Okefenokee <span aria-hidden="true">→</span></a>
       </div>
     </article>
+
   </main>
   <footer>
     <div class="wrap foot">
       <div>
         <strong>Sara Whittier</strong>
         <p>Environmental science · Brunswick, Georgia</p>
-        <small>xxx</small>
       </div>
       <div class="foot-links">
-        <a class="text-link" href="about.html">About me</a>
+        <a class="text-link" href="coursework.html">Course Work</a>
+        <a class="text-link" href="about.html">About Me</a>
         <a class="text-link" href="#top">Back to top <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
       </div>
     </div>
   </footer>
+  <script>
+    // EDIT YOUR PHOTOS HERE. Place the files in assets/ beside the other website images.
+    // Remove // before each photo you add. Each row contains a filename and a caption. Optionally add a third value for alt text.
+    // Example: ['trail.jpg', 'Philmont Scout Ranch', 'Our crew working on a hillside trail']
+    // Use the actual file extension (.jpg, .png, .webp). Capitalization must match.
+    const fieldPhotos = {
+      'trail-photo': [
+        // ['trail.webp', 'Trail and workcrew']
+      ],
+      'georgia-photos': [
+        ['portfolio/fire.webp', 'Fire management tech'],
+        ['portfolio/night-fire.webp', 'Fire management tech · Night fire']
+      ],
+      'west-photos': [
+        ['portfolio/idaho.webp', 'Idaho'],
+        ['portfolio/forest.webp', 'Forestry Technician']
+      ]
+      };
+
+    // Each figure has its own position. There is no timer or automatic advancement.
+    for (const [id, photos] of Object.entries(fieldPhotos)) {
+      const figure = document.getElementById(id);
+      if (!figure || !photos.length) continue;
+      let current = 0;
+      const name = figure.getAttribute('aria-label');
+      figure.innerHTML = `
+        <div class="fire-window">
+
+          <a target="_blank" rel="noopener" hidden></a>
+        </div>
+        <figcaption aria-live="polite" aria-atomic="true"></figcaption>`;
+
+      const frame = figure.querySelector('.fire-window');
+      const caption = figure.querySelector('figcaption');
+      const link = frame.querySelector('a');
+      const controls = document.createElement('div');
+
+      if (photos.length > 1) {
+        controls.className = 'fire-controls';
+        controls.innerHTML = `
+          <button type="button" class="fire-prev">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+          </button>
+          <div class="fire-meter" aria-hidden="true"><span></span></div>
+          <span class="fire-number" aria-hidden="true"></span>
+          <button type="button" class="fire-next">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+          </button>`;
+        figure.append(controls);
+        figure.setAttribute('role', 'region');
+        figure.setAttribute('aria-roledescription', 'carousel');
+        const previous = controls.querySelector('.fire-prev');
+        const next = controls.querySelector('.fire-next');
+        previous.setAttribute('aria-label', 'Previous photo, ' + name);
+        next.setAttribute('aria-label', 'Next photo, ' + name);
+        previous.onclick = () => showPhoto(current - 1);
+        next.onclick = () => showPhoto(current + 1);
+
+        // Arrow keys work whenever a control or photo in this carousel has focus.
+        figure.addEventListener('keydown', event => {
+          if (event.altKey || event.metaKey || event.ctrlKey) return;
+          if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
+            event.preventDefault();
+            showPhoto(current + (event.key === 'ArrowRight' ? 1 : -1));
+          }
+        });
+
+        // A vertical swipe scrolls normally. A horizontal swipe changes the photo.
+        let start;
+        let swiped = false;
+        frame.addEventListener('pointerdown', event => {
+          swiped = false;
+          start = event.isPrimary ? [event.clientX, event.clientY] : null;
+        });
+        frame.addEventListener('pointercancel', () => { start = null; });
+        frame.addEventListener('pointerup', event => {
+          if (!start) return;
+          const dx = event.clientX - start[0];
+          const dy = event.clientY - start[1];
+          start = null;
+          if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+            swiped = true;
+            showPhoto(current + (dx < 0 ? 1 : -1));
+          }
+        });
+        link.addEventListener('click', event => {
+          if (swiped && event.detail) event.preventDefault();
+          swiped = false;
+        });
+      }
+
+      function showPhoto(index) {
+        current = (index + photos.length) % photos.length;
+        const [filename, text, alt] = photos[current];
+        const position = (current + 1) + ' of ' + photos.length;
+        const path = 'assets/' + filename;
+
+        if (photos.length > 1) {
+          controls.querySelector('.fire-meter span').style.width = (current + 1) / photos.length * 100 + '%';
+          controls.querySelector('.fire-number').textContent = position;
+        }
+        caption.textContent = text;
+        if (photos.length > 1) {
+          const label = document.createElement('span');
+          label.className = 'sr';
+          label.textContent = 'Photo ' + position + '. ';
+          caption.prepend(label);
+        }
+
+        const photo = new Image();
+        photo.draggable = false;
+        photo.alt = alt || text;
+        link.draggable = false;
+        link.href = path;
+        link.setAttribute('aria-label', 'Open full photo in a new tab. ' + photo.alt);
+        if (document.activeElement === link) {
+          controls.querySelector('.fire-next')?.focus({preventScroll:true});
+        }
+        link.hidden = true;
+        link.replaceChildren(photo);
+        photo.onload = () => {
+          if (link.firstChild !== photo) return;
+          link.hidden = false;
+        };
+        photo.src = path;
+      }
+      showPhoto(0);
+    }
+  </script>
 </body>
 </html>

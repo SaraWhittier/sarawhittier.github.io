@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fire recovery in the Okefenokee | Sara Whittier</title>
+  <title>Fire Recovery in the Okefenokee | Sara Whittier</title>
   <meta name="description" content="Tracking vegetation change in a fire-prone wetland with two decades of satellite observations.">
   <link rel="icon" href="assets/mark.svg">
   <link rel="stylesheet" href="style.css">
+  <script src="media.js" defer></script>
   <script src="script.js" defer></script>
 </head>
 <body id="top">
@@ -17,48 +18,228 @@
       <button class="menu" aria-controls="navigation" aria-expanded="false">Menu <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button>
       <nav id="navigation" aria-label="Main">
         <a href="index.html">Home</a>
-        <a href="projects.html" aria-current="location">Projects</a>
-        <a href="experience.html">Experience</a>
-        <a href="gallery.html">Gallery</a>
-        <a href="about.html">About</a>
-        <a class="button" href="assets/Sara-Whittier-Resume.pdf" download>Résumé <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+        <a href="projects.html" aria-current="location">Research and Service Learning Projects</a>
+        <a href="fieldwork.html">Field Work</a>
+        <a href="experience.html">Work History</a>
+        <a href="coursework.html">Course Work</a>
+        <a href="about.html">About Me</a>
+        <a class="button" href="assets/Sara-Whittier-Resume.pdf" download>Resume <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
       </nav>
     </div>
   </header>
   <main id="main">
-    <article class="wrap page detail">
+    <article class="wrap page study">
       <a class="text-link" href="projects.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg> All projects</a>
-      <p class="eyebrow">Ecology · Remote sensing</p>
-      <h1>Fire recovery in the Okefenokee</h1>
-      <p class="lead">How does vegetation recover after fire in the Okefenokee, and how do those patterns vary with burn severity?</p>
-      <div class="split">
-        <div class="prose">
-          <h2>Reading the satellite record</h2>
-          <p>I used Google Earth Engine to combine Landsat imagery with MODIS burned-area records from 2004 to 2024. For each site, I followed three different satellite measures of vegetation greenness and moisture (NDVI, EVI, and NDMI).</p>
-          <h2>Modeling recovery</h2>
-          <p>I estimated burn severity from the change in the normalized burn ratio (dNBR). In R, I fit generalized additive mixed models to trace nonlinear changes over time while accounting for repeated observations at the same sites.</p>
-          <h2>Checking the model</h2>
-          <p>I held out one site at a time to see how well the models predicted conditions at a location they had never seen. A return to pre-fire greenness still leaves an important field question open. Which species have returned?</p>
-          <h2>Presentations</h2>
-          <p>I presented this work as a poster at AGU in 2025 and gave a talk at the IALE conference in 2026.</p>
-          <!-- Optional links to a public poster, report, or repository go here. -->
+      <p class="eyebrow">Ecology</p>
+      <h1>Fire Recovery in the Okefenokee</h1>
+      <!-- Heading: -->
+      <p class="lead">Modeling Long-Term Post-Fire Recovery in the Okefenokee Wetlands Using Remote Sensing and Generalized Additive Mixed Models.</p>
+      <section class="skill-focus">
+        <div>
+          <h2>Skills Gained</h2>
+          <p>R Workflows · Google Earth Engine · Generalized Additive mixed modeling</p>
         </div>
-        <figure>
-          <div class="frame"><img src="assets/map.webp" alt="Study area and sampling site locations in the Okefenokee Swamp, Georgia, USA."></div>
-          <figcaption>Study area and sampling site locations in the Okefenokee Swamp, Georgia, USA.</figcaption>
-        </figure>
+
+      </section>
+      <section class="why">
+        <div>
+          <h2>Why it matters</h2>
+          <p>To our knowledge, there has not been a published study that used long-term data to quantify multi-decadal vegetation trajectories using satellite data across numerous fires in the peat-dominated wetland, the Okefenokee swamp. We address this gap by testing whether fire severity controls recovery rates and trajectories more than final moisture state, using asymptotic and derivative-based metrics of Normalized Differential Moisture Index (NDMI) trajectories. By linking recovery rates to severity class, hydro-edaphic setting, and fire history, our study delivers the first landscape-scale assessment of long-term post-fire resilience in the Okefenokee and is a replicable remote-sensing framework for other peat/wetland systems.</p>
+        </div>
+        <dl class="facts">
+            <dt style="text-transform:none">Date:</dt>
+            <dd>March 2025 to Current</dd>
+            <dt style="text-transform:none">Authors:</dt>
+            <dd>Sara Whittier, Min-Cheng Tu</dd>
+
+          </dl>
+      </section>
+      <!-- The images in each row open together. Change both href and src when replacing a photo. -->
+
+      <div class="story-row">
+        <div class="story-text">
+          <h2>Background</h2>
+          <p>The Okefenokee is a fire-adapted swamp located in the Southeastern United States. Periodic wildfires influence long-term vegetation dynamics. Despite frequent fire regimes in the Okefenokee, no study has modeled long-term vegetation recovery across multiple events using satellite time series data.</p>
+          <h2>Question</h2>
+          <p>How does fire recovery change based on severity in the Okefenokee National Wildlife Refuge?</p>
+          <h2>Objective</h2>
+          <p>We aimed to quantify how fire severity and site conditions shape 20-year vegetation recovery dynamics using satellite-derived indices.</p>
+        </div>
+
+        <div class="inset cols-1 plots">
+          <a class="photo" href="assets/work/ok-map.webp">
+            <span class="frame"><img loading="lazy" width="3200" height="2473" src="assets/work/ok-map.webp" alt=""></span>
+            <span class="caption">Okefenokee National Wildlife Refuge · 114 sites <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+      </div>
+      <div class="story-row">
+        <div class="story-text">
+          <h2>Methods</h2>
+          <p>A Landsat-derived difference normalized burn ratio was used to assess fire severity across 114 sites. Vegetation indices (NDVI: Normalized Difference Vegetation Index, NDMI: Normalized Difference Moisture Index, and EVI: Enhanced Vegetation Index) were retrieved from peak growing seasons, and recovery trajectories were modeled with a generalized additive mixed model by using severity class and site characteristics.</p>
+          <p>Validation metrics such as Leave-One-Site-Out and full dataset fit were used to test model performance. Asymptotic and derivative-based approaches were also used to quantify vegetation trajectories.</p>
+        </div>
+
+        <div class="inset cols-1 plots">
+          <a class="photo" href="assets/work/ok-4.png">
+            <span class="frame"><img loading="lazy" width="1333" height="1000" src="assets/work/ok-4-preview.webp" alt=""></span>
+            <span class="caption">Spatial Distribution of Wildfire Occurrences Across Okefenokee Swamp <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+      </div>
+          
+      <section class="code-example">
+        <div class="row">
+          <h2>Fire Frequency</h2>
+          <a class="text-link" href="assets/work/fire-frequency.R" download>Download R sample ↓</a>
+        </div>
+        <p class="category">R · dplyr · ggplot2</p>
+        <pre tabindex="0" aria-label="Summary of unique fires per site"><code># Summary of unique fires per site
+fire_freq_summary &lt;- GAMM_AR_data %&gt;%
+  group_by(site_id) %&gt;%
+  summarise(
+    n_fires = n_distinct(fire_id),
+    .groups = &quot;drop&quot;
+  )</code></pre>
+        <details class="extra">
+          <summary>Plot distribution</summary>
+          <pre tabindex="0" aria-label="Fire frequency plot"><code>fig3_fire_freq &lt;- ggplot(
+  fire_freq_summary,
+  aes(x = factor(n_fires))
+) +
+  geom_bar(
+    fill = &quot;#2b83ba&quot;,
+    color = &quot;black&quot;,
+    width = 0.6,
+    alpha = 0.85
+  ) +
+  geom_text(
+    stat = &quot;count&quot;,
+    aes(label = after_stat(count)),
+    vjust = -0.5,
+    size = 4.5,
+    fontface = &quot;bold&quot;
+  ) +
+  scale_y_continuous(
+    expand = expansion(mult = c(0, 0.15))
+  ) +
+  labs(
+    x = &quot;Number of Wildfires Experienced (20-Year Window)&quot;,
+    y = &quot;Number of Sampling Sites&quot;,
+    title = &quot;Fire Frequency Distribution Across Okefenokee Sampling Sites&quot;
+  ) +
+  theme_bw(base_size = 10) +
+  theme(
+    panel.grid.minor = element_blank()
+  )
+
+print(fig3_fire_freq)</code></pre>
+        </details>
+      </section>
+      <h2>Current results</h2>
+        <div class="inset cols-2 plots">
+          <a class="photo" href="assets/work/ok-3.png">
+            <span class="frame"><img loading="lazy" width="1400" height="1000" src="assets/work/ok-3-preview.webp" alt=""></span>
+            <span class="caption">Fire Frequency Distribution Across Okefenokee Sampling Sites <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="photo" href="assets/work/ok-s4.png">
+            <span class="frame"><img loading="lazy" width="1450" height="725" src="assets/work/ok-s4-preview.webp" alt=""></span>
+            <span class="caption">Pre-Fire Baseline Index Distributions Across Burn Severity Classes <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+        <div class="inset cols-1 plots">
+          <a class="photo" href="assets/work/ok-7-6panel.png">
+            <span class="frame"><img loading="lazy" width="1450" height="892" src="assets/work/ok-7-6panel-preview.webp" alt=""></span>
+            <span class="caption">Post-Fire Vegetation Recovery Dynamics Across Indices in the Okefenokee Swamp <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+      <details class="extra">
+        <summary>Post-Fire Recovery Trajectories Across Vegetation Indices</summary>
+
+        <div class="inset cols-1 plots">
+          <a class="photo" href="assets/work/ok-7-multiindex.png">
+            <span class="frame"><img loading="lazy" width="1450" height="604" src="assets/work/ok-7-multiindex-preview.webp" alt=""></span>
+            <span class="caption">Post-Fire Recovery Trajectories Across Vegetation Indices <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="photo" href="assets/work/ok-8.png">
+            <span class="frame"><img loading="lazy" width="1450" height="604" src="assets/work/ok-8-preview.webp" alt=""></span>
+            <span class="caption">Post-Fire Rates of Change Across Vegetation Indices <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+        <div class="inset cols-3 plots">
+          <a class="photo" href="assets/work/ok-7-ndvi.png">
+            <span class="frame"><img loading="lazy" width="1143" height="1000" src="assets/work/ok-7-ndvi-preview.webp" alt=""></span>
+            <span class="caption">NDVI <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="photo" href="assets/work/ok-7-ndmi.png">
+            <span class="frame"><img loading="lazy" width="1143" height="1000" src="assets/work/ok-7-ndmi-preview.webp" alt=""></span>
+            <span class="caption">NDMI <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="photo" href="assets/work/ok-7-evi.png">
+            <span class="frame"><img loading="lazy" width="1143" height="1000" src="assets/work/ok-7-evi-preview.webp" alt=""></span>
+            <span class="caption">EVI <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+      </details>
+        <div class="inset cols-2 plots">
+          <a class="photo" href="assets/work/ok-5.png">
+            <span class="frame"><img loading="lazy" width="1333" height="1000" src="assets/work/ok-5-preview.webp" alt=""></span>
+            <span class="caption">Spatial Distribution of Site-Level Random Intercepts <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="photo" href="assets/work/ok-6.png">
+            <span class="frame"><img loading="lazy" width="1333" height="1000" src="assets/work/ok-6-preview.webp" alt=""></span>
+            <span class="caption">Continuous Gaussian Process Regional Spatial Trend <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+      <details class="extra">
+        <summary>GAMM diagnostics</summary>
+
+        <div class="inset cols-3 plots">
+          <a class="photo" href="assets/work/ok-s1.png">
+            <span class="frame"><img loading="lazy" width="1286" height="1000" src="assets/work/ok-s1-preview.webp" alt=""></span>
+            <span class="caption">NDMI GAMM diagnostics <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="photo" href="assets/work/ok-s2.png">
+            <span class="frame"><img loading="lazy" width="1286" height="1000" src="assets/work/ok-s2-preview.webp" alt=""></span>
+            <span class="caption">EVI GAMM diagnostics <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="photo" href="assets/work/ok-s3.png">
+            <span class="frame"><img loading="lazy" width="1286" height="1000" src="assets/work/ok-s3-preview.webp" alt=""></span>
+            <span class="caption">NDVI GAMM diagnostics <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+      </details>
+      <section id="media" data-project="okefenokee" hidden></section>
+      <section class="credits">
+          <h2>Presentations:</h2>
+          <p>Whittier S. C. and Tu M. Modeling Long-term Fire Recovery in the Okefenokee Wetlands Using Remote Sensing and GAMMs, Landscape Ecology Conference, May 2026, Athens, GA.</p>
+          <p>Whittier S. C. and Tu M. Modeling Long-term Fire Recovery in the Okefenokee Wetlands Using Remote Sensing and GAMMs, American Geophysical Union, December 2025, New Orleans, LA.</p>
+      </section>
+
+      <div class="continue">
+        <a class="text-link" href="projects.html">All projects</a>
+        <a class="text-link" href="shrimp.html">Ghost Shrimp Populations Surveys →</a>
       </div>
     </article>
+    <dialog aria-label="Gallery viewer">
+        <a class="full" target="_blank" rel="noopener" aria-label="Open full image"></a>
+        <div class="lightbar">
+          <p aria-live="polite"></p>
+          <button class="round previous" aria-label="Previous image"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+          <button class="round next" aria-label="Next image"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+          <button class="round close" aria-label="Close gallery"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+        </div>
+      </dialog>
   </main>
   <footer>
     <div class="wrap foot">
       <div>
         <strong>Sara Whittier</strong>
         <p>Environmental science · Brunswick, Georgia</p>
-        <small></small>
       </div>
       <div class="foot-links">
-        <a class="text-link" href="about.html">About me</a>
+        <a class="text-link" href="coursework.html">Course Work</a>
+        <a class="text-link" href="about.html">About Me</a>
         <a class="text-link" href="#top">Back to top <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
       </div>
     </div>
